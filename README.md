@@ -3,7 +3,7 @@
 Reproducible code, deterministic participant-grouped cross-validation fold assignments, and evaluation outputs for **ICICF-2027 Paper ID 953** (*Participant-Level Evaluation and Safety Audit of Frozen Foundation and Small Generative Models for Postprandial Glucose Guidance*).
 
 - **Repository URL:** https://github.com/Mythili23Manivel/Multimodal-Glucose-prediction
-- **Summary & Audit Artifacts:** `ICICF2027_Final_Results_Summary.csv`, `ICICF2027_Final_Reviewer_Compliance.txt`, `ICICF2027_AI_Clinical_Safety_Assessment_30.csv` (strictly blinded AI-assisted 6-criterion safety evaluation; human clinician review remains separate and queued via `plot_data/human_rating_sample_blinded_v2.csv`), and `ICICF2027_AI_Clinical_Safety_Table.csv`.
+
 
 ## Repository Contents
 
